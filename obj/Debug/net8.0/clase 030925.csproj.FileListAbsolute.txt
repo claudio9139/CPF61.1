@@ -1,0 +1,15 @@
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\bin\Debug\net8.0\clase 030925.exe
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\bin\Debug\net8.0\clase 030925.deps.json
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\bin\Debug\net8.0\clase 030925.runtimeconfig.json
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\bin\Debug\net8.0\clase 030925.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\bin\Debug\net8.0\clase 030925.pdb
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.AssemblyInfoInputs.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.AssemblyInfo.cs
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.csproj.CoreCompileInputs.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.sourcelink.json
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\refint\clase 030925.dll
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.pdb
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\clase 030925.genruntimeconfig.cache
+C:\Users\admin\Documents\VISUAL\CPF6\POO\claudio_gordon\clase 030925\obj\Debug\net8.0\ref\clase 030925.dll
